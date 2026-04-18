@@ -1,0 +1,31 @@
+.
+├── PROJECT_ARCHITECTURE_PLAN.md
+├── eslint.config.js
+├── index.html
+├── package-lock.json
+├── package.json
+├── public
+│   ├── favicon.svg
+│   └── icons.svg
+├── src
+│   ├── App.css
+│   ├── App.tsx
+│   ├── assets
+│   │   ├── hero.png
+│   │   ├── react.svg
+│   │   └── vite.svg
+│   ├── components
+│   │   └── InteractiveImage.tsx
+│   ├── contexts
+│   │   └── SelectionContext.tsx
+│   ├── hooks
+│   │   └── useViewportTransform.ts
+│   ├── index.css
+│   └── main.tsx
+├── tree.txt
+├── tsconfig.app.json
+├── tsconfig.json
+├── tsconfig.node.json
+└── vite.config.ts
+
+7 directories, 22 files
